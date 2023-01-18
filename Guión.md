@@ -1,14 +1,5 @@
 # Presentación TMA
 
-Subject: TMA
-assignment: Presentation🗣️
-course: https://www.notion.so/TMA-c3886a50fb56460790213d1d2cf41efd
-date: January 19, 2023
-days left: 0
-due date: ⏳ tomorrow
-mastery: none
-progress: not started
-
 # Diapo 1
 
 <aside>
